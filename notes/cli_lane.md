@@ -5,19 +5,18 @@ Fill during prework or the Slot 1 pause (Thu 10:35–10:45).
 ## Command run
 
 ```text
-# paste the exact command, e.g. claude --version
-# Cursor: agent --version, cursor-agent --version, or cursor --version
+claude --version
 ```
 
 ## Result
 
-- Exit / version string:
-- Working directory:
-- Tool: Claude Code / Codex / Cursor / other
+- Exit / version string: exit 0, `2.1.263 (Claude Code)`
+- Working directory: `C:\Users\aleal\Dropbox\Agentic Coding for Economists\ac4e-eief-workshop-fork`
+- Tool: Claude Code
 
 ## Blocker (if any)
 
-What failed and what you will try next. Do not paste secrets.
+None.
 
 ## Link forward
 

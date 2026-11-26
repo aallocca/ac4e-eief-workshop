@@ -24,6 +24,7 @@ change, the DiD and the number of stores.
 3. Compute the group means and the main DiD.
 4. Run the drop-store checks: the trim version, then the completers version.
 5. Write a short README note on how each version changes the sample.
+6. Write a tex file with all the results.
 
 ## Acceptance criteria (done when)
 
